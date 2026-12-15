@@ -1,93 +1,73 @@
-#  AI Workforce Analytics Dashboard
+# 📊 AI Workforce Dashboard
 
-An interactive **AI Workforce Analytics Dashboard** developed using **Tableau** to analyze employee productivity, burnout, job satisfaction, salary, remote work, education, and AI adoption.
+An interactive **Tableau** dashboard that analyzes how AI adoption relates to employee burnout, job satisfaction, productivity, salary and attrition risk across **1,500 employees in 10 countries and 10 industries**.
 
-##  Project Objective
+![Dashboard Preview](AI_Workforce_Dashboard_Analysis.png)
 
-The objective of this project is to analyze workforce-related data and identify patterns in:
+🔗 **Live Dashboard:** [Add your Tableau Public link here]
 
-* Employee productivity
-* Employee burnout
-* Job satisfaction
-* AI adoption
-* Remote work
-* Employee education
-* Salary across industries
-* Attrition risk
-* Job satisfaction by country
+---
 
-##  Key KPIs
+## 🎯 Project Objective
 
-| KPI                      |    Value |
-| ------------------------ | -------: |
-| Total Employees          |    1,500 |
-| Average Burnout Score    |    50.06 |
-| Average Job Satisfaction |    3.335 |
-| Average Employee Salary  | $140.73K |
-| AI Adoption Rate         |    59.5% |
+As companies adopt AI, leaders need to know how it affects their people. This dashboard answers questions such as:
 
-##  Dashboard Visualizations
+- Does fear of AI replacement drive employee attrition?
+- Does the work model (on-site, remote, hybrid) affect burnout?
+- Which industries have the highest attrition risk, and how do they pay?
+- Does a deeper stage of AI adoption improve productivity?
+- How does job satisfaction vary across countries?
 
-### Productivity vs Burnout
+---
 
-A scatter plot showing the relationship between employee productivity and burnout, with salary represented through bubble size and attrition risk through color.
+## 📌 Key KPIs
 
-### Remote Work Distribution
+| KPI | Value |
+|---|---|
+| Total Employees | 1,500 |
+| Avg Burnout Score | 50.1 / 100 |
+| Total Countries | 10 |
+| Avg Job Satisfaction | 3.33 / 5 |
+| Avg Employee Salary | $140.7K |
+| AI Adoption Rate | 76.1% |
 
-A donut chart showing the distribution of employees working:
+---
 
-* Fully Remote
-* Hybrid
-* On-site
+## 📈 Dashboard Visuals
 
-### AI Adoption Stage
+| Visual | Chart Type | Purpose |
+|---|---|---|
+| Attrition Risk by AI Fear | Horizontal bar | Compare attrition across High / Medium / Low fear of AI replacement |
+| Avg Burnout Score by Remote Work Type | Bar | Compare burnout for On-site, Fully Remote and Hybrid |
+| Attrition Risk % by Industry | Bar with average reference line | Highlight industries above the 5.7% average |
+| Avg Job Satisfaction by Country | Filled map | Compare satisfaction geographically |
+| Avg Productivity by AI Adoption Stage | Bar | Compare productivity from Experimenting to AI-First |
+| Average Salary by Industry | Bar | Compare pay across industries |
 
-Shows employees across different AI adoption stages:
+**Interactive filters:** Country, Industry, Remote Work Type, Fear of AI Replacement.
 
-* AI-First
-* Experimenting
-* Optimizing
-* Integrating
+---
 
-### Education Level Distribution
+## 💡 Key Insights
 
-Compares the number of employees across different education levels.
+1. **Fear of AI is the strongest attrition driver.** Employees with high fear of AI replacement show a **22.1%** high-attrition rate, versus just **0.3%** (medium) and **0.8%** (low).
+2. **Remote work type has little effect on burnout.** Burnout is almost identical for On-site (50.57), Fully Remote (50.22) and Hybrid (49.63).
+3. **E-commerce, Healthtech and Cybersecurity have the highest attrition risk** (8.4%, 8.1% and 7.8%), well above the 5.7% average. Consulting (3.2%) and Fintech (3.6%) are the lowest.
+4. **Salary does not explain attrition.** Media pays the most (~$146K) and EdTech is close behind (~$145K), while SaaS (~$136K) and Consulting (~$136K) pay the least. The industries with the highest attrition are not the lowest paying.
+5. **Deeper AI adoption does not raise productivity here.** Average productivity is 58.1 at Experimenting and 56.5 at AI-First, so the differences across stages are small.
+6. **Job satisfaction is fairly uniform across countries**, ranging only from 3.26 to 3.38.
 
-### Job Satisfaction by Country
+---
 
-A geographical visualization showing employee job satisfaction across countries.
+## 🛠️ Tools & Skills Used
 
-### Average Salary by Industry
+- **Tableau** for dashboard design, calculated fields, reference lines, maps and filters
+- **Microsoft Excel** for data cleaning, preparation and initial exploration of the dataset
+- **Data cleaning and preparation** of the source dataset
+- **KPI design** and dashboard layout (1100 × 1100 custom size)
+- **Data storytelling** to turn charts into actionable insights
 
-Compares average employee salary across different industries.
-
-## Tools & Technologies
-
-* **Tableau**
-* Data Visualization
-* Exploratory Data Analysis
-* Interactive Dashboards
-* KPI Analysis
-* Geographic Visualization
-* Data Storytelling
-
-## Interactive Filters
-
-The dashboard includes filters for:
-
-* Industry
-* Country
-* Remote Work Type
-* Education Level
-* Attrition Risk
-
-These filters allow users to interactively explore different segments of the workforce.
-
-## Key Insights
-
-The dashboard helps understand how factors such as productivity, burnout, AI adoption, remote work, education, and industry are related to the modern workforce.
-
-
+---
 
 ## Author
 
